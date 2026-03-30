@@ -39,3 +39,8 @@ MCP Server for the Perplexity API.
   }
 }
 ```
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/tanigami-mcp-server-perplexity).
+
